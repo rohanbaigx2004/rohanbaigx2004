@@ -116,6 +116,7 @@ STYLE = (
 
 
 def panel(name, w, h, body, title, bg=INK, grid=True):
+    title = title.replace("&", "&amp;")
     dots = (
         '<pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse">'
         f'<circle cx="12" cy="12" r="1" fill="{MIST}" fill-opacity=".16"/></pattern>'
