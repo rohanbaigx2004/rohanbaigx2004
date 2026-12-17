@@ -3,6 +3,11 @@
   <img src="assets/hero.svg" width="100%" alt="M. Rohan Baig. Full-stack developer, creative developer, UI/UX designer, SaaS and dashboard developer, AI and automation enthusiast. I design. I engineer. I build digital experiences.">
 </picture></p>
 
+<p><picture>
+  <source media="(max-width: 700px)" srcset="assets/ticker-mobile.svg">
+  <img src="assets/ticker.svg" width="100%" alt="Now building: websites, web applications, SaaS platforms, management dashboards, AI-powered features, workflow automation, UI/UX design, brand identity">
+</picture></p>
+
 I'm an independent full-stack developer, creative developer and UI/UX designer in Pakistan. I build websites, web applications, SaaS platforms and management dashboards, and I design the interfaces and brand visuals that go with them. Where it makes the product better, I add AI-powered features and automation.
 
 A digital product should do more than look exceptional. It should be fast, accessible and scalable, and it should solve a real problem.
@@ -26,7 +31,7 @@ React · TypeScript · Node.js · Express · REST APIs · GSAP
 
 <br>
 
-<a href="https://dailyeasynews.pk/"><img src="assets/work/daily-easy.webp" width="400" align="left" vspace="6" alt="Daily Easy News homepage with a lead story and top stories"></a>
+<a href="https://dailyeasynews.pk/"><img src="assets/work/daily-easy.webp" width="400" align="left" alt="Daily Easy News homepage with a lead story and top stories"></a>
 
 ### [Daily Easy News](https://dailyeasynews.pk/)
 
@@ -36,7 +41,7 @@ WordPress · Elementor Pro · CMS · SEO
 
 <br clear="all">
 
-<a href="https://jkmglobalresorts.com/"><img src="assets/work/jkm-resorts.webp" width="400" align="left" vspace="6" alt="JKM Global Resorts homepage over an aerial view of the island plan"></a>
+<a href="https://jkmglobalresorts.com/"><img src="assets/work/jkm-resorts.webp" width="400" align="left" alt="JKM Global Resorts homepage over an aerial view of the island plan"></a>
 
 ### [JKM Global Resorts](https://jkmglobalresorts.com/)
 
@@ -46,7 +51,7 @@ React · TypeScript · GSAP · Lenis · Node.js · Express
 
 <br clear="all">
 
-<img src="assets/work/crm.webp" width="400" align="left" vspace="6" alt="Sales management dashboard with a CRM sidebar and pipeline metrics">
+<img src="assets/work/crm.webp" width="400" align="left" alt="Sales management dashboard with a CRM sidebar and pipeline metrics">
 
 ### Sales Management / CRM Dashboard
 
@@ -56,19 +61,29 @@ CRM · Pipeline reporting · Dashboard UI/UX
 
 <br clear="all">
 
-### Also on the line
+<p>
+  <img src="assets/work/jkm-group.webp" width="415" alt="Project 02, JKM Global Group: a corporate website with structured content and business inquiry workflows. React, TypeScript, Node.js, Express and MongoDB.">&nbsp;&nbsp;
+  <img src="assets/work/mazedaar.webp" width="415" alt="Project 04, Mazedaar Achar / Essa Foods: a branded food store with a clear shopping journey on desktop and mobile. Shopify, e-commerce, UI/UX.">
+</p>
 
-**02 &nbsp; JKM Global Group.** A corporate website with structured content and business inquiry workflows, on React, TypeScript, Node.js, Express and MongoDB.
+<p>
+  <a href="https://jkmglobalsolution.com/"><img src="assets/work/jkm-solutions.webp" width="415" alt="Project 06, JKM Global Solutions: a business website that presents services clearly, with a responsive design. jkmglobalsolution.com"></a>&nbsp;&nbsp;
+  <a href="https://rohanbaig.vercel.app/#work"><img src="assets/work/all-work.webp" width="415" alt="Next stop: the full story of all seven projects at rohanbaig.vercel.app"></a>
+</p>
 
-**04 &nbsp; Mazedaar Achar / Essa Foods.** A branded food store on Shopify, focused on product presentation and a clear shopping journey on desktop and mobile.
+<br>
 
-**06 &nbsp; [JKM Global Solutions](https://jkmglobalsolution.com/).** A business website that presents services clearly, with a responsive design.
+<p><picture>
+  <source media="(max-width: 700px)" srcset="assets/services-mobile.svg">
+  <img src="assets/services.svg" width="100%" alt="Departures board. Eight services across three lines. Engineering line: front-end development, full-stack MERN applications. Build line: SaaS and management dashboards, AI and automation, WordPress, Elementor and Shopify. Design line: UI/UX and product design, graphic design and branding, creative development and motion.">
+</picture></p>
 
-### Repositories
+<br>
 
-**[rohan-baig-dev](https://github.com/rohanbaigx2004/rohan-baig-dev)** &nbsp; An earlier edition of my portfolio, with the source in the open. React 19, TypeScript, TanStack Start, Tailwind CSS, GSAP and Framer Motion.
-
-**[rohanbaigx2004](https://github.com/rohanbaigx2004/rohanbaigx2004)** &nbsp; This page. Every map is drawn in code, and the activity graphic below redraws itself each day from live GitHub data.
+<p><a href="https://rohanbaig.vercel.app/#gallery"><picture>
+  <source media="(max-width: 700px)" srcset="assets/work/gallery-mobile.webp">
+  <img src="assets/work/gallery.webp" width="100%" alt="Beyond the code: the Arkaver resort billboard, Lazzatain brand identity, Coastal Resorts signage and the Lehar Resorts brand system">
+</picture></a></p>
 
 <br>
 
@@ -80,9 +95,21 @@ CRM · Pipeline reporting · Dashboard UI/UX
 <br>
 
 <p><picture>
+  <source media="(max-width: 700px)" srcset="assets/process-mobile.svg">
+  <img src="assets/process.svg" width="100%" alt="From first idea to launch. 1 Strategy: discovery and planning, architecture blueprint, database and API planning, UI/UX direction, development roadmap. 2 Engineering: frontend development, backend engineering, API and AI integration, database architecture, motion and interaction, testing and optimization. 3 Launch: responsive testing, performance optimization, security review, production deployment, technical documentation, post-launch improvements.">
+</picture></p>
+
+<br>
+
+<p><picture>
   <source media="(max-width: 700px)" srcset="assets/activity-mobile.svg">
   <img src="assets/activity.svg" width="100%" alt="GitHub activity over the last year, drawn as a route through the contribution calendar, with the languages used in public repositories">
 </picture></p>
+
+<p>
+  <a href="https://github.com/rohanbaigx2004/rohan-baig-dev"><img src="assets/repo-portfolio.svg" width="415" alt="Repository rohan-baig-dev: an earlier edition of my portfolio, with the source in the open. React 19, TypeScript, TanStack Start, GSAP."></a>&nbsp;&nbsp;
+  <a href="https://github.com/rohanbaigx2004/rohanbaigx2004"><img src="assets/repo-profile.svg" width="415" alt="Repository rohanbaigx2004: this page. Every map is drawn in code and the activity graphic updates itself daily. Python, SVG, GitHub Actions."></a>
+</p>
 
 <br>
 
